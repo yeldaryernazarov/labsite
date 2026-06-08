@@ -336,9 +336,44 @@ h3 {
 .research-item p,
 .facility-list p,
 .platform-grid p,
+.media-section p,
 .vr-detail p,
 .contact p {
   color: var(--muted);
+}
+
+.media-section {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.72fr) minmax(320px, 1.28fr);
+  gap: clamp(24px, 6vw, 72px);
+  align-items: center;
+  border-top: 1px solid var(--line);
+}
+
+.media-copy {
+  max-width: 560px;
+}
+
+.media-copy p:last-child {
+  font-size: 1.05rem;
+}
+
+.video-frame {
+  overflow: hidden;
+  padding: 10px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.video-frame video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: var(--ink);
+  border-radius: 6px;
 }
 
 .split {
@@ -476,6 +511,7 @@ h3 {
 
   .band,
   .research-grid,
+  .media-section,
   .split,
   .platform-grid,
   .vr-detail,
